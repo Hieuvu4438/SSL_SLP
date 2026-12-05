@@ -1,0 +1,6 @@
+source: how2sign
+root: data/processed/madis/How2Sign
+expected_clips:
+  train: 30938
+  val: 1722
+  test: 2316

@@ -1,0 +1,6 @@
+source: csl
+root: data/processed/madis/CSL-Daily
+expected_clips:
+  train: 18399
+  val: 1077
+  test: 1176

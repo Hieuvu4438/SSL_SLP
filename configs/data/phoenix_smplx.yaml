@@ -1,0 +1,6 @@
+source: phoenix
+root: data/processed/madis/Phoenix_2014T
+expected_clips:
+  train: 7092
+  val: 519
+  test: 642

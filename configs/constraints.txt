@@ -1,0 +1,7 @@
+numpy==2.2.6
+torch==2.11.0
+PyYAML==6.0.3
+transformers==5.5.4
+sentencepiece==0.2.1
+protobuf==6.33.6
+smplx==0.1.28
